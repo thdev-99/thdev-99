@@ -8,7 +8,7 @@
 
 - 🌱 Currently studying **Computer Science**
 - 🚀 Building full-stack applications using **React, Next.js, Vue, Node.js, Flask**
-- 🌐 Portfolio & projects: <a href="https://www.romthokna.site" target="_blank">romthokna.site</a>
+- 🌐 Portfolio & projects: <a href="https://www.romthokna.online" target="_blank">romthokna.site</a>
 - 📝 I write about software engineering topics like **SDLC** and modern dev practices
 - 💬 Ask me about frontend architecture, backend APIs, and modern cloud-ready workflows
 - 📫 Contact me: **devx99.vm@protonmail.com**
